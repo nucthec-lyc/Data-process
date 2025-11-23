@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="54b8af27-77de-43a6-8e8a-31c28334ecd7" name="voc_data_aug" url="http://10.24.5.13">
+        <fileTransfer host="10.24.5.13" port="15026" rootFolder="/home/liuyongchun/Desktop/voc_data_augmentation" accessType="SFTP">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" shareSSLContext="true" />
+          </advancedOptions>
+          <option name="port" value="15026" />
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
